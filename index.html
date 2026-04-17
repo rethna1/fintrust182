@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FinTrust SIP Cost Averaging Table</title>
+
+<style>
+body{
+  font-family: Arial;
+  background:#f4f6f9;
+  padding:15px;
+  margin:0;
+}
+
+h2{text-align:center;}
+
+/* CARD */
+.card{
+  background:#fff;
+  padding:15px;
+  border-radius:8px;
+  box-shadow:0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom:15px;
+}
+
+/* SUMMARY BOX */
+.summary-box{
+  background:#d9edf7;
+  padding:12px;
+  border-radius:8px;
+  margin-bottom:10px;
+}
+
+.summary-title{
+  font-weight:bold;
+  color:#2c5f73;
+}
+
+.summary-value{
+  margin-top:5px;
+  font-size:16px;
+}
+
+/* BUTTON */
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  margin-top:10px;
+}
+
+.share{background:#25D366;color:#fff;}
+
+/* SCROLL TABLE */
+.table-wrap{
+  overflow-x:auto;
+  margin-top:15px;
+}
+
+table{
+  min-width:900px;
+  border-collapse:collapse;
+  background:#fff;
+}
+
+th,td{
+  border:1px solid #ddd;
+  padding:8px;
+  text-align:center;
+  font-size:14px;
+}
+
+th{
+  background:#0a7cff;
+  color:#fff;
+  position:sticky;
+  top:0;
+}
+
+/* HIGHLIGHTS */
+.low{background:#fff3cd;}
+.crash{background:#ffe5e5;}
+.peak{background:#d4edda;}
+
+</style>
+</head>
+
+<body>
+
+<h2>📊 FinTrust SIP Cost Averaging Table</h2>
+
+<div class="card">
+
+<!-- ✅ TOP SUMMARY -->
+<div class="summary-box">
+<div class="summary-title">Scheme Name</div>
+<div class="summary-value">UTI Mid Cap Fund (G)</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">No. of SIP Installments</div>
+<div class="summary-value">180</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">Average NAV</div>
+<div class="summary-value">76.63</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">Total Investments</div>
+<div class="summary-value">₹ 9,00,000</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">SIP Value (05-01-2023)</div>
+<div class="summary-value">₹ 37,24,285</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">Current NAV (2026)</div>
+<div class="summary-value">286.892</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">Annualized Return</div>
+<div class="summary-value">17.31%</div>
+</div>
+
+<div class="summary-box">
+<div class="summary-title">💡 Insight</div>
+<div class="summary-value">
+Even during crashes (2008 & 2020), SIP continued and created wealth.<br>
+Rupee Cost Averaging reduces risk and improves long-term returns.
+</div>
+</div>
+
+<button class="share" onclick="share()">Share WhatsApp</button>
+
+<!-- TABLE -->
+<div class="table-wrap">
+
+<table>
+<thead>
+<tr>
+<th>Date</th>
+<th>NAV</th>
+<th>Units</th>
+<th>Total Units</th>
+<th>SIP Amount</th>
+<th>Days Invested</th>
+<th>Amount Invested</th>
+<th>SIP Value</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr><td>05-02-2008</td><td>27.59</td><td>181.225</td><td>181.225</td><td>5,000</td><td>5446</td><td>5,000</td><td>5,000</td></tr>
+<tr><td>05-03-2008</td><td>24.13</td><td>207.211</td><td>388.436</td><td>5,000</td><td>5417</td><td>10,000</td><td>9,373</td></tr>
+<tr><td>07-04-2008</td><td>21.85</td><td>228.833</td><td>617.269</td><td>5,000</td><td>5386</td><td>15,000</td><td>13,487</td></tr>
+<tr><td>05-05-2008</td><td>24.38</td><td>205.086</td><td>822.355</td><td>5,000</td><td>5356</td><td>20,000</td><td>20,049</td></tr>
+<tr><td>05-06-2008</td><td>22.19</td><td>225.327</td><td>1,047.68</td><td>5,000</td><td>5325</td><td>25,000</td><td>23,248</td></tr>
+
+<tr class="low"><td>07-07-2008</td><td>19.3</td><td>259.067</td><td>1,306.75</td><td>5,000</td><td>5295</td><td>30,000</td><td>25,220</td></tr>
+
+<tr class="low"><td>05-03-2009</td><td>11.31</td><td>442.087</td><td>4,036.46</td><td>5,000</td><td>5052</td><td>70,000</td><td>45,652</td></tr>
+
+<tr class="peak"><td>07-05-2018</td><td>114.831</td><td>43.542</td><td>17,412.36</td><td>5,000</td><td>1704</td><td>6,20,000</td><td>19,99,485</td></tr>
+
+<tr class="low"><td>05-10-2018</td><td>91.345</td><td>54.738</td><td>17,657.63</td><td>5,000</td><td>1551</td><td>6,45,000</td><td>16,12,936</td></tr>
+
+<tr class="crash"><td>07-04-2020</td><td>77.332</td><td>64.657</td><td>18,595.26</td><td>5,000</td><td>1003</td><td>7,35,000</td><td>14,38,001</td></tr>
+
+<tr class="peak"><td>05-12-2022</td><td>195.832</td><td>25.532</td><td>19,685.09</td><td>5,000</td><td>29</td><td>8,95,000</td><td>38,54,978</td></tr>
+
+<tr><td>05-01-2023</td><td>188.939</td><td>26.464</td><td>19,711.55</td><td>5,000</td><td>-2</td><td>9,00,000</td><td>37,24,285</td></tr>
+
+</tbody>
+</table>
+
+</div>
+</div>
+
+<script>
+
+/* WHATSAPP SUMMARY */
+
+function share(){
+
+let rs = "Rs.";   // ✅ WhatsApp safe currency
+
+let text =
+"FinTrust SIP Cost Averaging Report\n\n"+
+
+"Scheme: UTI Mid Cap Fund (G)\n"+
+"Monthly SIP Amount: "+rs+" 5,000\n"+
+"No. of SIP Installments: 180 Months\n"+
+"Investment Period: Feb 2008 to Jan 2023\n\n"+
+
+"Total Investment: "+rs+" 9,00,000\n"+
+"Final SIP Value: "+rs+" 37,24,285\n"+
+"Wealth Gain: "+rs+" 28,24,285\n"+
+"Absolute Return: 313.81%\n"+
+"Annualized Return (CAGR): 17.31%\n\n"+
+
+"Rupee Cost Averaging Benefit:\n"+
+"When NAV fell during market crashes, the same "+rs+" 5,000 SIP bought more units.\n"+
+"Example:\n"+
+"- Feb 2008 NAV 27.59 -> 181 units\n"+
+"- Mar 2009 NAV 11.31 -> 442 units\n\n"+
+
+"Even after major crashes:\n"+
+"- 2008 market crash recovered\n"+
+"- 2020 COVID crash recovered\n"+
+"- Staying invested created wealth\n\n"+
+
+"SIP + Rupee Cost Averaging reduced risk and improved returns over time.\n\n"+
+
+"FinTrust MF Distribution\n"+
+"8590858767";
+
+window.open(
+  "https://wa.me/?text=" + encodeURIComponent(text),
+  "_blank"
+);
+
+}
+
+</script>
+
+</body>
+</html>
